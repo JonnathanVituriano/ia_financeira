@@ -1,0 +1,5 @@
+#ignora a pasta do ambiente virtual
+venv/
+
+#ignorar o arquivo de senhas
+.env
